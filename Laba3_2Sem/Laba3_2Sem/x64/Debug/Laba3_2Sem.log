@@ -1,0 +1,4 @@
+﻿  main.cpp
+D:\vs\Laba3_2Sem\Laba3_2Sem\main.cpp(380,19): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+D:\vs\Laba3_2Sem\Laba3_2Sem\main.cpp(590,16): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+  Laba3_2Sem.vcxproj -> D:\vs\Laba3_2Sem\x64\Debug\Laba3_2Sem.exe
